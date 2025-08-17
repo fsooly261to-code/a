@@ -1,0 +1,29 @@
+body {
+    background-color: antiquewhite;
+}
+.txt {
+    display: block;
+}
+
+.btn {
+    text-decoration: none;
+    display: inline-block;       /* يخليه يتصرف مثل زر */
+    padding: 10px 20px;          /* المسافة داخل الزر */
+    background-color: #3498db;   /* لون الخلفية */
+    color: white;                /* لون النص */
+    text-decoration: none;       /* إخفاء الخط */
+    border-radius: 8px;          /* الزوايا دائرية */
+    font-weight: bold;           /* خط عريض */
+    transition: 0.3s;            /* تأثير عند التمرير */
+}
+
+.btn:hover {
+    background-color: #2980b9;  
+}
+
+.top-center {
+  display: flex;
+  flex-direction: column;   /* ترتيب عمودي */
+  align-items: center;      /* توسيط أفقياً */
+  padding-top: 30px;        /* مسافة من الأعلى */
+}
